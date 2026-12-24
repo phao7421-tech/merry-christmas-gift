@@ -12,7 +12,7 @@ window.CHRISTMAS_CONFIG = {
   bearMessages: [
     "Merry Christmas!",
     "Giáng Sinh an lành & hạnh phúc!",
-    "Mọi điều ước đều thành hiện thực!"
+    "Mọi điều ước điều tốt nhất sẽ đến với chị!"
   ],
 
   // Thời gian tự đổi câu chúc của gấu bông (mili giây)
