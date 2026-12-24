@@ -23,8 +23,8 @@ window.CHRISTMAS_CONFIG = {
 
   // Nội dung lá thư (tự động gõ từng chữ với hiệu ứng máy đánh chữ)
   letterParagraphs: [
-    "Thân gửi em,",
-    "Noel lại đến rồi, chúc cô gái của anh một mùa Giáng sinh thật ấm áp và ngọt ngào. Mong mọi điều bình yên, may mắn sẽ đến với em. Dù ngoài kia có lạnh đến đâu, anh vẫn mong mình sẽ là một chút ấm áp trong trái tim em. Yêu em! 💗"
+    "Thân gửi chị của em,",
+    "Noel lại đến rồi, chúc chị gái của em một mùa Giáng sinh thật ấm áp và ngọt ngào. Mong mọi điều bình yên, may mắn sẽ đến với chị. Dù ngoài kia có lạnh đến đâu, em vẫn mong mình sẽ là một chút ấm áp trong trái tim chị. Yêu chị! 💗"
   ],
 
   // Tốc độ gõ chữ (ms mỗi ký tự - số nhỏ gõ nhanh hơn)
